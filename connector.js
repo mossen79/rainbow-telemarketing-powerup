@@ -18,9 +18,9 @@ TrelloPowerUp.initialize({
                     return t.card('name').then(function(card) {
                         var name = encodeURIComponent(card.name || '');
                         return t.modal({
-                            url: './script-popup.html?campaign=wymiana&card=' + name,
+                            url: './script-popup.html?campaign=wymiana&card=' + name + '&t=' + Date.now(),
                             fullscreen: true,
-                            title: 'WYMIANA Rainbow'
+                            title: 'Rainbow · skrypt rozmowy'
                         });
                     });
                 }
@@ -33,14 +33,14 @@ TrelloPowerUp.initialize({
                 title: 'WYMIANA',
                 text: 'Skrypt WYMIANA',
                 icon: 'https://mossen79.github.io/rainbow-telemarketing-powerup/icon-powerup.svg',
-                color: 'blue',
+                color: 'green',
                 callback: function(t) {
                     return t.card('name').then(function(card) {
                         var name = encodeURIComponent(card.name || '');
                         return t.modal({
-                            url: './script-popup.html?campaign=wymiana&card=' + name,
+                            url: './script-popup.html?campaign=wymiana&card=' + name + '&t=' + Date.now(),
                             fullscreen: true,
-                            title: 'WYMIANA Rainbow'
+                            title: 'Rainbow · skrypt rozmowy'
                         });
                     });
                 }

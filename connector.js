@@ -20,7 +20,7 @@ TrelloPowerUp.initialize({
                         return t.modal({
                             url: './script-popup.html?campaign=wymiana&card=' + name + '&t=' + Date.now(),
                             fullscreen: true,
-                            title: 'SYSTEMRAINBOW.PL Sp. z o.o. · skrypt rozmowy'
+                            accentColor: '#EEEFE8'
                         });
                     });
                 }
@@ -40,7 +40,7 @@ TrelloPowerUp.initialize({
                         return t.modal({
                             url: './script-popup.html?campaign=wymiana&card=' + name + '&t=' + Date.now(),
                             fullscreen: true,
-                            title: 'SYSTEMRAINBOW.PL Sp. z o.o. · skrypt rozmowy'
+                            accentColor: '#EEEFE8'
                         });
                     });
                 }

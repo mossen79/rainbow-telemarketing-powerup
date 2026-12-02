@@ -143,7 +143,7 @@ step("end_not_interested", "Nie zainteresowany", "Rozumiem. Dziękuję za rozmow
 step("end_no_device", "Brak odkurzacza wodnego", "Rozumiem, przeglądy robimy dla odkurzaczy wodnych. Dziękuję i miłego dnia!", [("NIE MA RAINBOW / odkurzacza wodnego", None)])
 step("end_callback_client", "Klient oddzwoni", "Oczywiście. Nasz numer wyświetli się w telefonie. Miłego dnia!", [("KLIENT ODDZWONI", None)])
 
-data = {"name": "WYMIANA Rainbow", "version": "6.1_Kancelaria_zielen_zloto_2026-12", "campaign": "wymiana", "steps": S}
+data = {"name": "WYMIANA Rainbow", "version": "7.0_Gabinet_ciemny_wyniki_2026-12", "campaign": "wymiana", "steps": S}
 # walidacja grafu
 bad = [(k, r["next"]) for k, v in S.items() for r in v["responses"] if r["next"] is not None and r["next"] not in S]
 reach, todo = set(), ["start"]

@@ -662,3 +662,11 @@ body {
 .termin-opis { font-weight: 700; color: #1e3a8a; }
 .zapis-ok { color: #166534; font-weight: 700; margin-top: 12px; }
 .zapis-blad { color: #b91c1c; font-weight: 700; margin-top: 12px; }
+
+.adres-box { position: relative; margin-top: 6px; }
+.adres-box input { width: 100%; box-sizing: border-box; font-size: 16px; padding: 8px 10px; border: 1px solid #93c5fd; border-radius: 8px; background: #fff; color: #0f172a; }
+.adres-lista { position: absolute; left: 0; right: 0; z-index: 20; background: #fff; border-radius: 8px; box-shadow: 0 6px 18px rgba(0,0,0,.15); max-height: 240px; overflow-y: auto; }
+.adres-opcja { padding: 9px 12px; cursor: pointer; color: #0f172a; border-bottom: 1px solid #e2e8f0; }
+.adres-opcja:hover { background: #dbeafe; }
+#adres-opis { margin-top: 6px; }
+.adres-m { margin-top: 8px; max-width: 220px; }

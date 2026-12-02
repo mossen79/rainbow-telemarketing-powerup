@@ -46,7 +46,7 @@ step("book_sam", "Termin – osoba samotna",
 step("book_termin", "Zapisanie terminu",
  "Zapisuję: [DZIEŃ, DATA] o godzinie [GODZINA].\n\nAdres to [ADRES], zgadza się?",
  [("Tak, zgadza się", "confirm")],
- "Wybierz poniżej dzień i godzinę, a adres wpisz w notatkach. Po kliknięciu UMÓWIONO karta sama przejdzie do UMÓWIONE POKAZY z datą, a klient dostanie SMS.")
+ "Wybierz poniżej dzień i godzinę, a potem wpisz adres i kliknij podpowiedź z listy (pinezka na mapie dla doradcy). Numer mieszkania wpisz w małym polu pod adresem. Po kliknięciu UMÓWIONO karta sama przejdzie do UMÓWIONE POKAZY z datą, a klient dostanie SMS.")
 S["book_termin"]["picker"] = "termin"
 
 step("confirm", "Potwierdzenie",
@@ -143,7 +143,7 @@ step("end_not_interested", "Nie zainteresowany", "Rozumiem. Dziękuję za rozmow
 step("end_no_device", "Brak odkurzacza wodnego", "Rozumiem, przeglądy robimy dla odkurzaczy wodnych. Dziękuję i miłego dnia!", [("NIE MA RAINBOW / odkurzacza wodnego", None)])
 step("end_callback_client", "Klient oddzwoni", "Oczywiście. Nasz numer wyświetli się w telefonie. Miłego dnia!", [("KLIENT ODDZWONI", None)])
 
-data = {"name": "WYMIANA Rainbow", "version": "5.2_Przeglad_clinch_2026-12", "campaign": "wymiana", "steps": S}
+data = {"name": "WYMIANA Rainbow", "version": "5.3_Przeglad_clinch_adres_2026-12", "campaign": "wymiana", "steps": S}
 # walidacja grafu
 bad = [(k, r["next"]) for k, v in S.items() for r in v["responses"] if r["next"] is not None and r["next"] not in S]
 reach, todo = set(), ["start"]

@@ -1,6 +1,6 @@
 {
   "name": "WYMIANA Rainbow",
-  "version": "5.3_Przeglad_clinch_adres_2026-12",
+  "version": "5.4_Przeglad_adres_pola_2026-12",
   "campaign": "wymiana",
   "steps": {
     "start": {
@@ -174,7 +174,7 @@
     "book_termin": {
       "name": "Zapisanie terminu",
       "say": "Zapisuję: [DZIEŃ, DATA] o godzinie [GODZINA].\n\nAdres to [ADRES], zgadza się?",
-      "tip": "Wybierz poniżej dzień i godzinę, a potem wpisz adres i kliknij podpowiedź z listy (pinezka na mapie dla doradcy). Numer mieszkania wpisz w małym polu pod adresem. Po kliknięciu UMÓWIONO karta sama przejdzie do UMÓWIONE POKAZY z datą, a klient dostanie SMS.",
+      "tip": "Wybierz poniżej dzień i godzinę. Adres wpisuj po kolei w okienka: ulica (kliknij podpowiedź, uzupełni miejscowość), nr domu, nr mieszkania. Kod podpowie mapa, potwierdź go z klientem. Na wsi bez ulic: ulica pusta, miejscowość wybierz z listy (z powiatem), potem numer. Po kliknięciu UMÓWIONO karta sama przejdzie do UMÓWIONE POKAZY z datą, a klient dostanie SMS.",
       "responses": [
         {
           "label": "Tak, zgadza się",

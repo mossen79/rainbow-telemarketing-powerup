@@ -1,6 +1,6 @@
 {
   "name": "WYMIANA Rainbow",
-  "version": "5.0_Przeglad_z_dojazdem_2026-12",
+  "version": "5.1_Przeglad_z_dojazdem_termin_2026-12",
   "campaign": "wymiana",
   "steps": {
     "start": {
@@ -174,17 +174,19 @@
     "book_termin": {
       "name": "Zapisanie terminu",
       "say": "Zapisuję: [DZIEŃ, DATA] o godzinie [GODZINA].\n\nAdres to [ADRES], zgadza się?",
+      "tip": "Wybierz poniżej dzień i godzinę, a adres wpisz w notatkach. Po kliknięciu UMÓWIONO karta sama przejdzie do UMÓWIONE POKAZY z datą, a klient dostanie SMS.",
       "responses": [
         {
           "label": "Tak, zgadza się",
           "next": "confirm"
         }
-      ]
+      ],
+      "picker": "termin"
     },
     "confirm": {
       "name": "Potwierdzenie",
       "say": "Doskonale. Jeszcze krótko:\n\n1. Proszę przygotować odkurzacz z akcesoriami, żeby doradca mógł go sprawdzić.\n2. Dziś dostanie Pani SMS z potwierdzeniem, a doradca zadzwoni dzień wcześniej.\n3. (para) Proszę, żebyście byli Państwo oboje, wtedy dojazd i przegląd są gratis.\n\nPrzy okazji doradca pokaże nowy model, który właśnie wchodzi. Jeśli Państwo zechcą, zobaczycie, ile byłby wart obecny sprzęt w rozliczeniu. Niczego nie musicie.\n\nDo zobaczenia [DZIEŃ]!",
-      "tip": "Zdanie o nowym modelu mów ZAWSZE, bo wtedy klient nie odwołuje wizyty. W Trello: data na karcie + przesuń do UMÓWIONE POKAZY, SMS pójdzie sam.",
+      "tip": "Zdanie o nowym modelu mów ZAWSZE, bo wtedy klient nie odwołuje wizyty. Kliknij UMÓWIONO: termin, notatki i SMS zrobią się same.",
       "responses": [
         {
           "label": "UMÓWIONO - Zapisz",
@@ -534,14 +536,15 @@
     },
     "callback_scheduled": {
       "name": "Zaplanowano oddzwonienie",
-      "say": "Super, zapisuję i oddzwonię w ustalonym terminie. Dziękuję, do usłyszenia!",
-      "tip": "W Trello: data na karcie + przesuń do DO ODDZWONIENIA.",
+      "say": "Super, zapisuję i oddzwonię [DZIEŃ] o [GODZINA]. Dziękuję, do usłyszenia!",
+      "tip": "Wybierz poniżej, kiedy oddzwonić. Karta sama przejdzie do DO ODDZWONIENIA z przypomnieniem.",
       "responses": [
         {
           "label": "ODDZWONIĆ - Zapisz",
           "next": null
         }
-      ]
+      ],
+      "picker": "oddzwonienie"
     },
     "end_wrong_number": {
       "name": "Zły numer",
@@ -556,7 +559,7 @@
     "end_not_interested": {
       "name": "Nie zainteresowany",
       "say": "Rozumiem. Dziękuję za rozmowę. Miłego dnia!",
-      "tip": "W Trello: przesuń do ODPADY, w komentarzu jedno słowo, dlaczego.",
+      "tip": "Wpisz w notatkach jednym słowem, dlaczego. Karta sama pójdzie do ODPADÓW.",
       "responses": [
         {
           "label": "NIE ZAINTERESOWANY",

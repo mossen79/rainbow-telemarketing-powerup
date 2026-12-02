@@ -674,3 +674,9 @@ body {
 .adres-opcja:hover { background: #dbeafe; }
 #adres-opis { display: block; margin-top: 8px; }
 .adres-brak { color: #b45309; }
+
+.mapa-spotkan { height: 280px; margin-top: 6px; border-radius: 10px; border: 1px solid #93c5fd; overflow: hidden; z-index: 0; }
+.mapa-lista { margin-top: 8px; font-size: 14px; color: #0f172a; line-height: 1.5; }
+.mapa-legenda { font-weight: 400; text-transform: none; letter-spacing: 0; margin-left: 8px; color: #475569; }
+.kropka { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin: 0 3px 0 8px; vertical-align: middle; }
+.kropka.nowy { background: #22c55e; } .kropka.dzien { background: #ef4444; } .kropka.inne { background: #94a3b8; }

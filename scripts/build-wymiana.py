@@ -17,11 +17,11 @@ step("intro", "Przedstawienie",
  "Pauza po imieniu. Nie mów na początku 'wymiana' ani 'nowy model'.")
 
 step("hook", "Bezpłatny przegląd z dojazdem",
- "Zostawili Państwo u nas kontakt w sprawie swojego odkurzacza wodnego. W tym miesiącu robimy w Państwa okolicy BEZPŁATNE PRZEGLĄDY.\n\nPrzyjeżdża nasz doradca, sprawdza silnik, separator i szczotki, mówi, co wymaga uwagi, i ocenia, ile urządzenie jest dziś warte.\n\nDla par dojazd i przegląd są całkowicie bezpłatne.\n\nPrzydałby się Państwu taki przegląd?",
+ "Zostawili Państwo u nas kontakt w sprawie swojego odkurzacza wodnego. W tym miesiącu robimy w Państwa okolicy BEZPŁATNE PRZEGLĄDY.\n\nPrzyjeżdża nasz doradca, sprawdza silnik, separator i szczotki, mówi, co wymaga uwagi, i ocenia, ile urządzenie jest dziś warte.\n\nDla par dojazd i przegląd są całkowicie bezpłatne.\n\nSkoro przegląd i dojazd są za darmo, to warto z tego skorzystać, prawda?",
  [("Tak / Może", "kw_stan"), ("Ile to kosztuje?", "objection_cena"), ("Co sprzedajecie?", "objection_sprzedaz"),
   ("Działa, nie chcę wymieniać", "objection_dziala"), ("Zepsuty / nie działa", "objection_zepsuty"),
   ("Mam inną markę", "objection_marka"), ("Muszę pomyśleć", "objection_pomyslec"), ("Nie, dziękuję", "objection_niezainteresowany")],
- "Kluczowe słowa: BEZPŁATNY PRZEGLĄD, DARMOWY DOJAZD. Po pytaniu milcz i czekaj.")
+ "Kluczowe słowa: BEZPŁATNY PRZEGLĄD, DARMOWY DOJAZD. ZASADA: każda wypowiedź kończy się pytaniem, na które klient mówi 'tak' (…prawda? …zgodzi się Pani?). Dodawaj imię w wołaczu: 'prawda, Pani Krysiu?'. Po pytaniu milcz i czekaj.")
 
 step("kw_stan", "Stan urządzenia",
  "Jak się teraz sprawuje? Pracuje głośniej, coś szwankuje?\n\nI ile ma mniej więcej lat?",
@@ -50,7 +50,7 @@ step("book_termin", "Zapisanie terminu",
 S["book_termin"]["picker"] = "termin"
 
 step("confirm", "Potwierdzenie",
- "Doskonale. Jeszcze krótko:\n\n1. Proszę przygotować odkurzacz z akcesoriami, żeby doradca mógł go sprawdzić.\n2. Dziś dostanie Pani SMS z potwierdzeniem, a doradca zadzwoni dzień wcześniej.\n3. (para) Proszę, żebyście byli Państwo oboje, wtedy dojazd i przegląd są gratis.\n\nPrzy okazji doradca pokaże nowy model, który właśnie wchodzi. Jeśli Państwo zechcą, zobaczycie, ile byłby wart obecny sprzęt w rozliczeniu. Niczego nie musicie.\n\nDo zobaczenia [DZIEŃ]!",
+ "Doskonale. Jeszcze krótko:\n\n1. Proszę przygotować odkurzacz z akcesoriami, żeby doradca mógł go sprawdzić.\n2. Dziś dostanie Pani SMS z potwierdzeniem, a doradca zadzwoni dzień wcześniej.\n3. (para) Proszę, żebyście byli Państwo oboje, wtedy dojazd i przegląd są gratis.\n\nPrzy okazji doradca pokaże nowy model, który właśnie wchodzi. Jeśli Państwo zechcą, zobaczycie, ile byłby wart obecny sprzęt w rozliczeniu. Niczego nie musicie.\n\nZapisze sobie Pani ten termin w kalendarzu, dobrze? Do zobaczenia [DZIEŃ]!",
  [("UMÓWIONO - Zapisz", None)],
  "Zdanie o nowym modelu mów ZAWSZE, bo wtedy klient nie odwołuje wizyty. Kliknij UMÓWIONO: termin, notatki i SMS zrobią się same.")
 
@@ -80,25 +80,25 @@ step("objection_czas", "Nie mam czasu",
  "Rozumiem. Zadzwonić wieczorem, koło 18, czy jutro przed południem?",
  [("Wieczorem / jutro", "callback_scheduled"), ("Dobra, mów", "hook"), ("Ja zadzwonię", "end_callback_client")])
 step("objection_cena", "Ile to kosztuje?",
- "Przegląd i dojazd nic nie kosztują, jeśli będziecie Państwo oboje. Doradca sprawdzi urządzenie i powie, w jakim jest stanie, bez żadnych opłat i zobowiązań.",
- [("OK", "kw_stan"), ("Pyta o cenę nowego", "objection_cena_nowy"), ("Nie, dziękuję", "end_not_interested")])
+ "Przegląd i dojazd nic nie kosztują, jeśli będziecie Państwo oboje. Doradca sprawdzi urządzenie i powie, w jakim jest stanie, bez żadnych opłat i zobowiązań. Skoro to nic nie kosztuje, to warto się spotkać, prawda?",
+ [("Tak", "kw_stan"), ("Pyta o cenę nowego", "objection_cena_nowy"), ("Nie, dziękuję", "end_not_interested")])
 step("objection_cena_nowy", "Ile kosztuje nowy?",
- "To zależy od konfiguracji i od tego, ile wart jest Pani obecny sprzęt. Tego nie da się uczciwie powiedzieć przez telefon. Doradca policzy na miejscu, bez zobowiązań. A przegląd i tak jest za darmo.",
- [("OK", "kw_stan"), ("Za drogie / nie stać mnie", "objection_drogo"), ("Nie, dziękuję", "end_not_interested")],
+ "To zależy od konfiguracji i od tego, ile wart jest Pani obecny sprzęt. Tego nie da się uczciwie powiedzieć przez telefon. Doradca policzy na miejscu, bez zobowiązań. A przegląd i tak jest za darmo, więc warto najpierw sprawdzić, ile jest wart Pani sprzęt, zgodzi się Pani?",
+ [("Tak", "kw_stan"), ("Za drogie / nie stać mnie", "objection_drogo"), ("Nie, dziękuję", "end_not_interested")],
  "Nie podawaj kwot ani marki nowego modelu.")
 step("objection_drogo", "Za drogie",
- "Rozumiem. Przegląd jest bezpłatny, a nowego modelu nikt nie każe kupować. Zobaczy Pani i zdecyduje sama. Sprawdzimy chociaż, w jakim stanie jest Pani odkurzacz?",
- [("OK", "kw_stan"), ("Nie", "end_not_interested")])
+ "Rozumiem. Przegląd jest bezpłatny, a nowego modelu nikt nie każe kupować. Zobaczy Pani i zdecyduje sama. A sprawdzić za darmo, w jakim stanie jest Pani odkurzacz, zawsze warto, prawda?",
+ [("Tak", "kw_stan"), ("Nie", "end_not_interested")])
 step("objection_sprzedaz", "Co sprzedajecie?",
- "Przez telefon nic. Umawiam tylko bezpłatny przegląd Pani odkurzacza. Doradca przy okazji pokaże nowy model, ale co Pani z tym zrobi, to wyłącznie Pani decyzja.",
- [("OK", "kw_stan"), ("Nie, dziękuję", "end_not_interested")],
+ "Przez telefon nic. Umawiam tylko bezpłatny przegląd Pani odkurzacza. Doradca przy okazji pokaże nowy model, ale co Pani z tym zrobi, to wyłącznie Pani decyzja. Uczciwie postawiona sprawa, prawda?",
+ [("Tak", "kw_stan"), ("Nie, dziękuję", "end_not_interested")],
  "Mów wprost i spokojnie. Szczerość = mniej odwołanych wizyt.")
 step("objection_dziala", "Działa, nie chcę wymieniać",
- "I bardzo dobrze. Nikt nie każe wymieniać. Przegląd jest po to, żeby działał dalej: sprawdzimy silnik i szczotki, zanim coś padnie.",
- [("OK", "kw_stan"), ("Nie potrzebuję", "end_not_interested")])
+ "I bardzo dobrze. Nikt nie każe wymieniać. Przegląd jest po to, żeby działał dalej: sprawdzimy silnik i szczotki, zanim coś padnie. Lepiej sprawdzić teraz za darmo, niż potem płacić za naprawę, prawda?",
+ [("Tak", "kw_stan"), ("Nie potrzebuję", "end_not_interested")])
 step("objection_zepsuty", "Zepsuty / nie działa",
- "Tym bardziej warto. Doradca zobaczy, co się stało, i powie, co dalej. Dojazd mamy gratis.",
- [("OK", "kw_para"), ("Nie, dziękuję", "end_not_interested")],
+ "Tym bardziej warto. Doradca zobaczy, co się stało, i powie, co dalej. W związku z tym, że mamy darmowy dojazd, to chyba warto się z nami spotkać, prawda?",
+ [("Tak", "kw_para"), ("Nie, dziękuję", "end_not_interested")],
  "ZAPISZ, co się zepsuło.")
 step("objection_marka", "Inna marka",
  "Przeglądamy różne odkurzacze wodne, nie tylko jedną markę. Jaki ma Pani model i jak się sprawuje?",
@@ -117,15 +117,15 @@ step("objection_nie_zglaszal", "Nie zgłaszałem się",
  "Przepraszam, możliwe, że wypełniał ktoś z rodziny. Tak czy inaczej, robimy w okolicy bezpłatne przeglądy odkurzaczy wodnych. Mają Państwo taki w domu?",
  [("Tak, mamy", "hook"), ("Nie mam odkurzacza wodnego", "end_no_device"), ("Nie, dziękuję", "end_not_interested")])
 step("objection_skad", "Skąd macie numer?",
- "Zostawiła Pani kontakt w formularzu, na Facebooku albo na naszej stronie. Jeśli wypełniał ktoś z rodziny, nic się nie stało.",
+ "Zostawiła Pani kontakt w formularzu, na Facebooku albo na naszej stronie. Jeśli wypełniał ktoś z rodziny, nic się nie stało. Skoro już jesteśmy w kontakcie, powiem w dwóch zdaniach, o co chodzi, dobrze?",
  [("Aha, OK", "hook"), ("Nie zgłaszałem się", "objection_nie_zglaszal"), ("Nie, dziękuję", "end_not_interested")],
  "Data zgłoszenia jest na karcie Trello.")
 step("objection_obcy", "Nie wpuszczam obcych",
- "Rozumiem. Doradca ma identyfikator, a dzień wcześniej dostanie Pani SMS i telefon. Może też Pani oddzwonić na ten numer i sprawdzić.",
- [("OK", "kw_para"), ("Nie", "end_not_interested")])
+ "Rozumiem. Doradca ma identyfikator, a dzień wcześniej dostanie Pani SMS i telefon. Może też Pani oddzwonić na ten numer i sprawdzić. Przy takich zabezpieczeniach może Pani być spokojna, prawda?",
+ [("Tak", "kw_para"), ("Nie", "end_not_interested")])
 step("objection_wiek", "Po co mi to w tym wieku?",
- "Właśnie dlatego. Czyste powietrze w domu to mniej kurzu i alergenów dla płuc. A przegląd jest za darmo, nic Pani nie traci.",
- [("OK", "kw_para"), ("Nie", "end_not_interested")],
+ "Właśnie dlatego. Czyste powietrze w domu to mniej kurzu i alergenów dla płuc. A przegląd jest za darmo, nic Pani nie traci. O zdrowie warto dbać w każdym wieku, prawda?",
+ [("Tak", "kw_para"), ("Nie", "end_not_interested")],
  "Seniorzy: mów wolniej, daj czas na odpowiedź, bez presji.")
 
 step("callback", "Ponowny kontakt",
@@ -143,7 +143,7 @@ step("end_not_interested", "Nie zainteresowany", "Rozumiem. Dziękuję za rozmow
 step("end_no_device", "Brak odkurzacza wodnego", "Rozumiem, przeglądy robimy dla odkurzaczy wodnych. Dziękuję i miłego dnia!", [("NIE MA RAINBOW / odkurzacza wodnego", None)])
 step("end_callback_client", "Klient oddzwoni", "Oczywiście. Nasz numer wyświetli się w telefonie. Miłego dnia!", [("KLIENT ODDZWONI", None)])
 
-data = {"name": "WYMIANA Rainbow", "version": "5.1_Przeglad_z_dojazdem_termin_2026-12", "campaign": "wymiana", "steps": S}
+data = {"name": "WYMIANA Rainbow", "version": "5.2_Przeglad_clinch_2026-12", "campaign": "wymiana", "steps": S}
 # walidacja grafu
 bad = [(k, r["next"]) for k, v in S.items() for r in v["responses"] if r["next"] is not None and r["next"] not in S]
 reach, todo = set(), ["start"]

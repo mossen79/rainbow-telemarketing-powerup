@@ -1,6 +1,6 @@
 {
   "name": "WYMIANA Rainbow",
-  "version": "5.1_Przeglad_z_dojazdem_termin_2026-12",
+  "version": "5.2_Przeglad_clinch_2026-12",
   "campaign": "wymiana",
   "steps": {
     "start": {
@@ -47,8 +47,8 @@
     },
     "hook": {
       "name": "Bezpłatny przegląd z dojazdem",
-      "say": "Zostawili Państwo u nas kontakt w sprawie swojego odkurzacza wodnego. W tym miesiącu robimy w Państwa okolicy BEZPŁATNE PRZEGLĄDY.\n\nPrzyjeżdża nasz doradca, sprawdza silnik, separator i szczotki, mówi, co wymaga uwagi, i ocenia, ile urządzenie jest dziś warte.\n\nDla par dojazd i przegląd są całkowicie bezpłatne.\n\nPrzydałby się Państwu taki przegląd?",
-      "tip": "Kluczowe słowa: BEZPŁATNY PRZEGLĄD, DARMOWY DOJAZD. Po pytaniu milcz i czekaj.",
+      "say": "Zostawili Państwo u nas kontakt w sprawie swojego odkurzacza wodnego. W tym miesiącu robimy w Państwa okolicy BEZPŁATNE PRZEGLĄDY.\n\nPrzyjeżdża nasz doradca, sprawdza silnik, separator i szczotki, mówi, co wymaga uwagi, i ocenia, ile urządzenie jest dziś warte.\n\nDla par dojazd i przegląd są całkowicie bezpłatne.\n\nSkoro przegląd i dojazd są za darmo, to warto z tego skorzystać, prawda?",
+      "tip": "Kluczowe słowa: BEZPŁATNY PRZEGLĄD, DARMOWY DOJAZD. ZASADA: każda wypowiedź kończy się pytaniem, na które klient mówi 'tak' (…prawda? …zgodzi się Pani?). Dodawaj imię w wołaczu: 'prawda, Pani Krysiu?'. Po pytaniu milcz i czekaj.",
       "responses": [
         {
           "label": "Tak / Może",
@@ -185,7 +185,7 @@
     },
     "confirm": {
       "name": "Potwierdzenie",
-      "say": "Doskonale. Jeszcze krótko:\n\n1. Proszę przygotować odkurzacz z akcesoriami, żeby doradca mógł go sprawdzić.\n2. Dziś dostanie Pani SMS z potwierdzeniem, a doradca zadzwoni dzień wcześniej.\n3. (para) Proszę, żebyście byli Państwo oboje, wtedy dojazd i przegląd są gratis.\n\nPrzy okazji doradca pokaże nowy model, który właśnie wchodzi. Jeśli Państwo zechcą, zobaczycie, ile byłby wart obecny sprzęt w rozliczeniu. Niczego nie musicie.\n\nDo zobaczenia [DZIEŃ]!",
+      "say": "Doskonale. Jeszcze krótko:\n\n1. Proszę przygotować odkurzacz z akcesoriami, żeby doradca mógł go sprawdzić.\n2. Dziś dostanie Pani SMS z potwierdzeniem, a doradca zadzwoni dzień wcześniej.\n3. (para) Proszę, żebyście byli Państwo oboje, wtedy dojazd i przegląd są gratis.\n\nPrzy okazji doradca pokaże nowy model, który właśnie wchodzi. Jeśli Państwo zechcą, zobaczycie, ile byłby wart obecny sprzęt w rozliczeniu. Niczego nie musicie.\n\nZapisze sobie Pani ten termin w kalendarzu, dobrze? Do zobaczenia [DZIEŃ]!",
       "tip": "Zdanie o nowym modelu mów ZAWSZE, bo wtedy klient nie odwołuje wizyty. Kliknij UMÓWIONO: termin, notatki i SMS zrobią się same.",
       "responses": [
         {
@@ -299,10 +299,10 @@
     },
     "objection_cena": {
       "name": "Ile to kosztuje?",
-      "say": "Przegląd i dojazd nic nie kosztują, jeśli będziecie Państwo oboje. Doradca sprawdzi urządzenie i powie, w jakim jest stanie, bez żadnych opłat i zobowiązań.",
+      "say": "Przegląd i dojazd nic nie kosztują, jeśli będziecie Państwo oboje. Doradca sprawdzi urządzenie i powie, w jakim jest stanie, bez żadnych opłat i zobowiązań. Skoro to nic nie kosztuje, to warto się spotkać, prawda?",
       "responses": [
         {
-          "label": "OK",
+          "label": "Tak",
           "next": "kw_stan"
         },
         {
@@ -317,11 +317,11 @@
     },
     "objection_cena_nowy": {
       "name": "Ile kosztuje nowy?",
-      "say": "To zależy od konfiguracji i od tego, ile wart jest Pani obecny sprzęt. Tego nie da się uczciwie powiedzieć przez telefon. Doradca policzy na miejscu, bez zobowiązań. A przegląd i tak jest za darmo.",
+      "say": "To zależy od konfiguracji i od tego, ile wart jest Pani obecny sprzęt. Tego nie da się uczciwie powiedzieć przez telefon. Doradca policzy na miejscu, bez zobowiązań. A przegląd i tak jest za darmo, więc warto najpierw sprawdzić, ile jest wart Pani sprzęt, zgodzi się Pani?",
       "tip": "Nie podawaj kwot ani marki nowego modelu.",
       "responses": [
         {
-          "label": "OK",
+          "label": "Tak",
           "next": "kw_stan"
         },
         {
@@ -336,10 +336,10 @@
     },
     "objection_drogo": {
       "name": "Za drogie",
-      "say": "Rozumiem. Przegląd jest bezpłatny, a nowego modelu nikt nie każe kupować. Zobaczy Pani i zdecyduje sama. Sprawdzimy chociaż, w jakim stanie jest Pani odkurzacz?",
+      "say": "Rozumiem. Przegląd jest bezpłatny, a nowego modelu nikt nie każe kupować. Zobaczy Pani i zdecyduje sama. A sprawdzić za darmo, w jakim stanie jest Pani odkurzacz, zawsze warto, prawda?",
       "responses": [
         {
-          "label": "OK",
+          "label": "Tak",
           "next": "kw_stan"
         },
         {
@@ -350,11 +350,11 @@
     },
     "objection_sprzedaz": {
       "name": "Co sprzedajecie?",
-      "say": "Przez telefon nic. Umawiam tylko bezpłatny przegląd Pani odkurzacza. Doradca przy okazji pokaże nowy model, ale co Pani z tym zrobi, to wyłącznie Pani decyzja.",
+      "say": "Przez telefon nic. Umawiam tylko bezpłatny przegląd Pani odkurzacza. Doradca przy okazji pokaże nowy model, ale co Pani z tym zrobi, to wyłącznie Pani decyzja. Uczciwie postawiona sprawa, prawda?",
       "tip": "Mów wprost i spokojnie. Szczerość = mniej odwołanych wizyt.",
       "responses": [
         {
-          "label": "OK",
+          "label": "Tak",
           "next": "kw_stan"
         },
         {
@@ -365,10 +365,10 @@
     },
     "objection_dziala": {
       "name": "Działa, nie chcę wymieniać",
-      "say": "I bardzo dobrze. Nikt nie każe wymieniać. Przegląd jest po to, żeby działał dalej: sprawdzimy silnik i szczotki, zanim coś padnie.",
+      "say": "I bardzo dobrze. Nikt nie każe wymieniać. Przegląd jest po to, żeby działał dalej: sprawdzimy silnik i szczotki, zanim coś padnie. Lepiej sprawdzić teraz za darmo, niż potem płacić za naprawę, prawda?",
       "responses": [
         {
-          "label": "OK",
+          "label": "Tak",
           "next": "kw_stan"
         },
         {
@@ -379,11 +379,11 @@
     },
     "objection_zepsuty": {
       "name": "Zepsuty / nie działa",
-      "say": "Tym bardziej warto. Doradca zobaczy, co się stało, i powie, co dalej. Dojazd mamy gratis.",
+      "say": "Tym bardziej warto. Doradca zobaczy, co się stało, i powie, co dalej. W związku z tym, że mamy darmowy dojazd, to chyba warto się z nami spotkać, prawda?",
       "tip": "ZAPISZ, co się zepsuło.",
       "responses": [
         {
-          "label": "OK",
+          "label": "Tak",
           "next": "kw_para"
         },
         {
@@ -469,7 +469,7 @@
     },
     "objection_skad": {
       "name": "Skąd macie numer?",
-      "say": "Zostawiła Pani kontakt w formularzu, na Facebooku albo na naszej stronie. Jeśli wypełniał ktoś z rodziny, nic się nie stało.",
+      "say": "Zostawiła Pani kontakt w formularzu, na Facebooku albo na naszej stronie. Jeśli wypełniał ktoś z rodziny, nic się nie stało. Skoro już jesteśmy w kontakcie, powiem w dwóch zdaniach, o co chodzi, dobrze?",
       "tip": "Data zgłoszenia jest na karcie Trello.",
       "responses": [
         {
@@ -488,10 +488,10 @@
     },
     "objection_obcy": {
       "name": "Nie wpuszczam obcych",
-      "say": "Rozumiem. Doradca ma identyfikator, a dzień wcześniej dostanie Pani SMS i telefon. Może też Pani oddzwonić na ten numer i sprawdzić.",
+      "say": "Rozumiem. Doradca ma identyfikator, a dzień wcześniej dostanie Pani SMS i telefon. Może też Pani oddzwonić na ten numer i sprawdzić. Przy takich zabezpieczeniach może Pani być spokojna, prawda?",
       "responses": [
         {
-          "label": "OK",
+          "label": "Tak",
           "next": "kw_para"
         },
         {
@@ -502,11 +502,11 @@
     },
     "objection_wiek": {
       "name": "Po co mi to w tym wieku?",
-      "say": "Właśnie dlatego. Czyste powietrze w domu to mniej kurzu i alergenów dla płuc. A przegląd jest za darmo, nic Pani nie traci.",
+      "say": "Właśnie dlatego. Czyste powietrze w domu to mniej kurzu i alergenów dla płuc. A przegląd jest za darmo, nic Pani nie traci. O zdrowie warto dbać w każdym wieku, prawda?",
       "tip": "Seniorzy: mów wolniej, daj czas na odpowiedź, bez presji.",
       "responses": [
         {
-          "label": "OK",
+          "label": "Tak",
           "next": "kw_para"
         },
         {
